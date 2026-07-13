@@ -1,0 +1,19 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+#
+__pycache__/
+*.pyc
+
+# Credenciales
+.env
+
+# Data local
+data/
+*.csv
+*.parquet
+*.json
+
+# Logs
+logs/
