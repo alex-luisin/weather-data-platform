@@ -22,6 +22,7 @@ dbt/logs/
 
 # hadoop
 hadoop/
+hadoop/bin
 
 # Variables de entorno y SO
 .env
