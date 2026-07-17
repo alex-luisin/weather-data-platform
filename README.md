@@ -25,7 +25,7 @@ El flujo de datos sigue una arquitectura de capas (Medallion Architecture):
 * **Transformación y Modelado:** dbt (Data Build Tool)
 * **BI / Visualización:** Metabase
 
-## Demostración Visual
+## Explicación
 
 ### 1. Orquestación Automatizada (Airflow)
 El pipeline completo se ejecuta de forma secuencial y tolerante a fallos.
