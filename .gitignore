@@ -20,6 +20,9 @@ dbt/target/
 dbt/dbt_packages/
 dbt/logs/
 
+# hadoop
+hadoop/
+
 # Variables de entorno y SO
 .env
 .DS_Store
