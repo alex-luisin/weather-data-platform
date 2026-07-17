@@ -1,19 +1,25 @@
 # Entornos virtuales
-.venv/
 venv/
-env/
-#
+.venv/
 __pycache__/
-*.pyc
 
-# Credenciales
-.env
-
-# Data local
-data/
-*.csv
-*.parquet
-*.json
-
-# Logs
+# Logs y datos locales de Airflow
 logs/
+plugins/
+dags/__pycache__/
+debug_dbt.txt
+
+# Datos locales del Data Lake
+data/raw/*
+data/silver/*
+data/gold/*
+!data/.gitkeep
+
+# Archivos de dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+
+# Variables de entorno y SO
+.env
+.DS_Store

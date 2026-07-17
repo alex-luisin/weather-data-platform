@@ -1,0 +1,12 @@
+name: 'weather_warehouse'
+version: '1.0.0'
+config-version: 2
+
+profile: 'weather_profile'
+
+model-paths: ["models"]
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  weather_warehouse:
+    materialized: table

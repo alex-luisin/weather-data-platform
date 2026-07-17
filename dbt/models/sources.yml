@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw_data
+    schema: public
+    tables:
+      - name: staging_weather
+        description: "Tabla cruda proveniente de la capa Silver del Data Lake"
