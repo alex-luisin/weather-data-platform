@@ -1,8 +1,8 @@
-# 🌤️ Modern Data Stack: Weather Data Platform End-to-End
+# Modern Data Stack: Weather Data Platform End-to-End
 
 Proyecto de prueba. Extrae datos climáticos mediante una API REST, los procesa en un Data Lake utilizando Spark, y los transforma en un Data Warehouse (PostgreSQL) aplicando modelado dimensional con dbt, todo orquestado mediante Apache Airflow.
 
-## 🏗️ Arquitectura del Proyecto
+## Arquitectura del Proyecto
 
 El flujo de datos sigue una arquitectura de capas (Medallion Architecture):
 1. **Extracción (Capa Raw):** Ingesta de datos desde la API de OpenWeatherMap usando Python y guardado en formato Parquet.
@@ -14,7 +14,7 @@ El flujo de datos sigue una arquitectura de capas (Medallion Architecture):
 
 ![Arquitectura del Pipeline](assets/arquitectura.png)
 
-## 🛠️ Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
 * **Lenguaje:** Python, SQL
 * **Infraestructura:** Docker & Docker Compose
@@ -25,7 +25,7 @@ El flujo de datos sigue una arquitectura de capas (Medallion Architecture):
 * **Transformación y Modelado:** dbt (Data Build Tool)
 * **BI / Visualización:** Metabase
 
-## 🚀 Demostración Visual
+## Demostración Visual
 
 ### 1. Orquestación Automatizada (Airflow)
 El pipeline completo se ejecuta de forma secuencial y tolerante a fallos.
