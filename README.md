@@ -1,4 +1,4 @@
-# Modern Data Stack: Weather Data Platform End-to-End
+# Data Project: Weather Data Platform
 
 Proyecto de prueba. Extrae datos climáticos mediante una API REST, los procesa en un Data Lake utilizando Spark, y los transforma en un Data Warehouse (PostgreSQL) aplicando modelado dimensional con dbt, todo orquestado mediante Apache Airflow.
 
